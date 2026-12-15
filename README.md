@@ -49,6 +49,11 @@ Un lector de libros electrónicos para Windows, gratuito y de código abierto: t
 | **Lenguajes** | HTML · CSS · Java · TypeScript |
 | **Enfoque** | Desarrollo de aplicaciones web |
 
+## Redes sociales
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-rosado-sarri%C3%B3n-64b03044a/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DRosadoS)
+
 <br>
 
 <div align="center">
