@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi, I'm David 👋
+# Hola, soy David 👋
 
-**Web application development student (DAW)** learning by building real projects.
+**Estudiante de Desarrollo de Aplicaciones Web (DAW)** que aprende construyendo proyectos reales.
 
 <br>
 
@@ -15,44 +15,44 @@
 
 <br>
 
-## About me
+## Sobre mí
 
-I'm studying **DAW** (*Desarrollo de Aplicaciones Web*, a vocational degree in web application development) and I enjoy turning ideas into software that people can actually use.
+Estudio el ciclo formativo de **DAW** (*Desarrollo de Aplicaciones Web*) y me gusta convertir ideas en software que la gente pueda usar de verdad.
 
-- 🎓 Studying web application development
-- 🛠️ Languages and tools I know: **HTML**, **CSS**, **Java** and **TypeScript**
-- 🌱 Always learning, one project at a time
+- 🎓 Estudiante de Desarrollo de Aplicaciones Web
+- 🛠️ Lenguajes y herramientas que conozco: **HTML**, **CSS**, **Java** y **TypeScript**
+- 🌱 Siempre aprendiendo, un proyecto detrás de otro
 
-## Featured project
+## Proyecto destacado
 
 <table>
 <tr>
 <td width="96" align="center">
-<a href="https://github.com/DRosadoS/readit"><img src="https://raw.githubusercontent.com/DRosadoS/readit/main/src-tauri/icons/128x128%402x.png" width="72" alt="ReadIt logo"></a>
+<a href="https://github.com/DRosadoS/readit"><img src="https://raw.githubusercontent.com/DRosadoS/readit/main/src-tauri/icons/128x128%402x.png" width="72" alt="Logo de ReadIt"></a>
 </td>
 <td>
 
 ### [ReadIt](https://github.com/DRosadoS/readit)
 
-A free and open-source e-book reader for Windows: your library, highlights, notes, reading statistics, backups and a dictionary, all on your own computer. Written in TypeScript (with Rust and Tauri) and translated into six languages.
+Un lector de libros electrónicos para Windows, gratuito y de código abierto: tu biblioteca, subrayados, notas, estadísticas de lectura, copias de seguridad y diccionario, todo en tu propio ordenador. Escrito en TypeScript (con Rust y Tauri) y traducido a seis idiomas.
 
-[![Download](https://img.shields.io/github/v/release/DRosadoS/readit-releases?style=flat-square&color=7c3aed&label=latest%20release)](https://github.com/DRosadoS/readit-releases/releases/latest)
+[![Descargar](https://img.shields.io/github/v/release/DRosadoS/readit-releases?style=flat-square&color=7c3aed&label=última%20versión)](https://github.com/DRosadoS/readit-releases/releases/latest)
 
 </td>
 </tr>
 </table>
 
-## Skills
+## Habilidades
 
 | | |
 |---|---|
-| **Languages** | HTML · CSS · Java · TypeScript |
-| **Focus** | Web application development |
+| **Lenguajes** | HTML · CSS · Java · TypeScript |
+| **Enfoque** | Desarrollo de aplicaciones web |
 
 <br>
 
 <div align="center">
 
-<sub>Thanks for stopping by ✨</sub>
+<sub>Gracias por pasarte por aquí ✨</sub>
 
 </div>
